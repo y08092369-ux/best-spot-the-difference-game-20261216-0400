@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>A Century in Two Pictures — 8 places, 96 differences, 800 years</title>
+<meta name="description" content="A spot-the-difference game where every difference is 100 years of change: 8 places painted then and now, 12 story differences in each.">
+<style>
+  html, body { margin: 0; height: 100%; overflow: hidden; background: #0b0d24; }
+  #game { position: fixed; inset: 0; display: block; touch-action: none; }
+  /* Read aloud, never shown: the status line screen readers announce. */
+  #status { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+</style>
+</head>
+<body>
+<canvas id="game" aria-label="A Century in Two Pictures: two pictures of the same place a hundred years apart. Click the twelve differences in each of eight places; every find tells a one-line story of what changed."></canvas>
+<p id="status" role="status" aria-live="polite"></p>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
